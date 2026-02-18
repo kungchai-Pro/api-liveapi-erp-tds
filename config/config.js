@@ -4,7 +4,6 @@ const sqlConfig = {
     password:'api@2021',
     database:'LIVEAPI',
     server:'192.168.0.116',
-
     user: 'adminapi',
     password:'api@2021',
     database: 'LIVE7',
